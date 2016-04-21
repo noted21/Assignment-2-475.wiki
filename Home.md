@@ -1,0 +1,12 @@
+Edward Lum
+ISYS 475
+Assignment 2 
+
+Github was founded in Febuary 2008 allowing developers to collaborate with one another using web-based Git repositories. Developers are motivated to use Github because it allows collaboration on a grand scale, which developers can discover, use and contribute to projects. For the first several years Github was founded they were able to fund itself, but in 2012 they partnered with Andressen Horowtiz and a few others within the recent years. Developers also support Github by either donating or paying for the service that Github provides. 
+
+Github has more than 14 million users and over 35 million projects. Tech companies use Github as a source to evaluate job candidates by assigning coding task and having them submit a repository for evaluation. Companies can push software products through Github’s repositories like Mumble a Voip or qBittorrent which I use and are both open source software. End-users of products can download 3rd party patches, mods or updates that can improve the core product such as FiSH 10 for mIRC which helps with encryption. Github also list over a 100 U.S. federal agencies who have used Github to share and collaborate.
+
+The developer who created the repository would be the moderator who allows or denies pull request. To allow other developers to contribute the moderator would fork his repository to other developers as to give them a copy of the repository. After the developer receives the repository through the fork they would create a separate branch other than the master branch. By creating a new branch there would be no confusion when the developer merges back to the moderator. After the moderator checks and approves the pull request they would also create a new branch such as “test” branch in order to merge the test and developers branches together to check and confirm everything is correct before merging with the master branch. Even though the Github is a open source community moderators still have authority over there repositories to ensure that no one can just scrutinize the moderators repository.
+
+Github has a quick and easy guide starting from creating repositories to merging pull request and making a commit. Github also has free online training for everyone. There are also a wide variety of tutorials and tools that can catch people up to speed such as the learning tools we did earlier in class. (ex. Git-it) Githubs website has an open source tab that leads to major open source projects that users can begin participating in.
+
